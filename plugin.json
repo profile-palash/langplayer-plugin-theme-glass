@@ -1,0 +1,106 @@
+{
+  "apiVersion": 1,
+  "author": "Palash",
+  "help": "Clear liquid-glass colours with the Inter font, in Light Glass and Dark Glass. Colours and font only; no code runs.",
+  "homepage": "https://github.com/profile-palash/langplayer-plugin-theme-glass",
+  "hosts": [],
+  "id": "org.langplayer.theme.glass",
+  "name": "Glass",
+  "permissions": [],
+  "settings": [
+    {
+      "default": "light",
+      "help": "Light Glass or Dark Glass.",
+      "key": "variant",
+      "label": "Variant",
+      "options": [
+        {
+          "label": "Light Glass",
+          "value": "light"
+        },
+        {
+          "label": "Dark Glass",
+          "value": "dark"
+        }
+      ],
+      "type": "choice"
+    }
+  ],
+  "theme": {
+    "font": {
+      "family": "Inter",
+      "file": "fonts/Inter.ttf"
+    },
+    "variants": [
+      {
+        "colors": {
+          "accent": "#004a9e",
+          "activeRow": "#e0cfe4f8",
+          "amber": "#7a4d00",
+          "bg": "#dfe8f2",
+          "border": "#8c5f7186",
+          "cinemaPill": "#e6f5f8fc",
+          "cueActive": "#101828",
+          "cueSegment": "#803d4a5c",
+          "cyan": "#005f6b",
+          "glass": "#40ffffff",
+          "glassStrong": "#73ffffff",
+          "green": "#17652c",
+          "hoverWash": "#1f004a9e",
+          "muted": "#35445a",
+          "overlayMuted": "#e8eef5",
+          "overlayText": "#ffffff",
+          "panel": "#f0ffffff",
+          "panel2": "#e6eef4fb",
+          "raised": "#e0d3e2f0",
+          "red": "#b01230",
+          "text": "#101828",
+          "tooltipBg": "#101828",
+          "tooltipText": "#ffffff",
+          "translation": "#933600",
+          "translationOverlay": "#ffcc66"
+        },
+        "glass": true,
+        "id": "light",
+        "label": "Light Glass",
+        "mode": "light"
+      },
+      {
+        "colors": {
+          "accent": "#8fc0ff",
+          "activeRow": "#e02c4668",
+          "amber": "#ffd479",
+          "bg": "#141a24",
+          "border": "#998fc0ff",
+          "cinemaPill": "#e61c2432",
+          "cueActive": "#ffffff",
+          "cueSegment": "#80c2cede",
+          "cyan": "#6fd3e7",
+          "glass": "#24ffffff",
+          "glassStrong": "#3dffffff",
+          "green": "#7ee2a0",
+          "hoverWash": "#338fc0ff",
+          "muted": "#ccd8ea",
+          "overlayMuted": "#dbe4f0",
+          "overlayText": "#ffffff",
+          "panel": "#f01c2432",
+          "panel2": "#e6263244",
+          "raised": "#e0324258",
+          "red": "#ffa4b8",
+          "text": "#f4f7fb",
+          "tooltipBg": "#f4f7fb",
+          "tooltipText": "#141a24",
+          "translation": "#ffb37a",
+          "translationOverlay": "#ffb37a"
+        },
+        "glass": true,
+        "id": "dark",
+        "label": "Dark Glass",
+        "mode": "dark"
+      }
+    ]
+  },
+  "type": "theme",
+  "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-theme-glass/main/latest.json",
+  "version": "1.0.0"
+}

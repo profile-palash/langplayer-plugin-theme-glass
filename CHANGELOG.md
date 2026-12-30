@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 - 2026-12-31
+
+- Clarified the look: Glass is data-only colours and font, with a bit opaque liquid-glass main background inside LangPlayer and near-opaque panels, menus, and dropdowns. No background blur and no core change.
+
 ## 1.0.0 - 2026-12-31
 
 - First Glass theme: Light Glass (default) and Dark Glass variants, Inter font, colours and font only.

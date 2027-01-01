@@ -1,12 +1,29 @@
 {
+  "aliases": [
+    "glass"
+  ],
   "apiVersion": 1,
+  "authCapability": {
+    "type": "none",
+    "userKey": false
+  },
   "author": "Palash",
+  "capabilities": [
+    "theme"
+  ],
+  "category": "Themes",
   "help": "Clear liquid-glass colours with the Inter font, in Light Glass and Dark Glass. Colours and font only; no code runs.",
   "homepage": "https://github.com/profile-palash/langplayer-plugin-theme-glass",
   "hosts": [],
   "id": "org.langplayer.theme.glass",
+  "languages": [],
+  "manifestVersion": 2,
   "name": "Glass",
   "permissions": [],
+  "replaces": [
+    "org.langplayer.theme.tokyo-night:glass",
+    "org.langplayer.theme.catppuccin:glass"
+  ],
   "settings": [
     {
       "default": "light",
@@ -23,9 +40,12 @@
           "value": "dark"
         }
       ],
+      "role": "theme.variant",
       "type": "choice"
     }
   ],
+  "settingsSchemaVersion": 2,
+  "setup": false,
   "theme": {
     "font": {
       "family": "Inter",
@@ -102,5 +122,5 @@
   },
   "type": "theme",
   "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-theme-glass/main/latest.json",
-  "version": "1.0.1"
+  "version": "1.0.2"
 }

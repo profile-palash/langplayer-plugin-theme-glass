@@ -29,7 +29,7 @@
       "default": "light",
       "help": "Light Glass or Dark Glass.",
       "key": "variant",
-      "label": "Variant",
+      "label": "Style",
       "options": [
         {
           "label": "Light Glass",
